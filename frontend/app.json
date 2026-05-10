@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "南昌航空大学图书借阅",
+    "slug": "nchu-library",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1E40AF"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nchu.library"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1E40AF"
+      },
+      "package": "com.nchu.library"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
